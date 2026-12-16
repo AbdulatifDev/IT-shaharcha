@@ -7,30 +7,44 @@ footer {
   display: flex;
   align-items: flex-start;
   justify-content: space-around;
-  padding-top: 70px;
-  word-spacing: 2px;
-  background:
-    radial-gradient(
-        ellipse at top left,
-        rgba(0, 119, 255, 0.35),
-        transparent 45%
-    ),
-    radial-gradient(
-        ellipse at bottom right,
-        rgba(0, 174, 255, 0.2),
-        transparent 40%
-    ),
-    linear-gradient(
-        120deg,
-        #061B50,
-        #082B75,
-        #03194A
-    );
-  * {
-    font-family: "Poppins", sans-serif;
-  }
-  width: 100vw;
-  height: 350px;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 40px 24px;
+    background-image:
+        radial-gradient(
+            ellipse at 5% 0%,
+            rgba(0, 174, 255, 0.65),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 95% 100%,
+            rgba(0, 119, 255, 0.5),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(0, 65, 180, 0.35),
+            transparent 70%
+        ),
+        linear-gradient(
+            125deg,
+            #020b2e 0%,
+            #061b50 25%,
+            #082b75 50%,
+            #03194a 75%,
+            #010827 100%
+        );
+    overflow: hidden;
+    color: white;
+
+  width: 100%;
+  min-height: 350px;
+}
+footer * {
+  font-family: "Poppins", sans-serif;
+}
+footer > div:nth-child(1){
+  width: 250px;
 }
 footer > div:nth-child(1) > p:nth-child(2) {
   font-size: 32px;
@@ -40,26 +54,73 @@ footer > div:nth-child(1) > p:nth-child(2) {
 footer > div:nth-child(1) > p:nth-child(3) {
   font-size: 14px;
   font-weight: 400;
-  color: rgb(8, 115, 203);
+  color: rgb(149,193,230);
   margin: 0;
 }
+footer > div:nth-child(1) > p:nth-child(4) {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(255, 255, 255);
+}
+footer > div:nth-child(1) > img{
+  width: 120px;
+  height: 50px;
+}
+footer > div:nth-child(1) > div > a{
+  text-decoration: none;
+  padding: 9px 9px;
+  margin-top: 15px;
+  display: inline-block ;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+footer > div:nth-child(1) > div > a > i{
+  font-size: 23px;
+}
 footer > div:nth-child(2) > p:nth-child(1) {
-  font-size: 18px;
+  font-size: 21px;
   font-weight: 600;
   color: #fff;
 }
+/* footer > div:nth-child(2) > p:nth-child(1)::before{
+  width: 2px;
+  height: 15px;
+  background-color: rgb(38, 255, 0);
+} */
 footer > div:nth-child(2) > a{
   font-size: 14px;
   font-weight: 400;
   text-decoration: none;
+  margin-top: 20px;
   display: block;
   color: white;
 }
-
-a {
-  text-decoration: underline;
+footer > div:nth-child(2) > a:hover{
+  color: blue;
+  font-size: 15px;
 }
-
+footer > div:nth-child(3) > p{
+  font-size: 21px;
+  font-weight: 600;
+  color: white;
+}
+footer > div:nth-child(3) > label > *{
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+}
+footer > div:nth-child(4) > p{
+  font-size: 21px;
+  font-weight: 600;
+  color: white;
+}
+footer > div:nth-child(4) > label > *{
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+}
 p {
   margin-top: 25px;
 }
