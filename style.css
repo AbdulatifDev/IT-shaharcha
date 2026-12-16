@@ -142,7 +142,7 @@ footer > div:nth-child(3) > label > .course {
   border-radius: 14px;
   background-color: #087df3;
 }
-footer > div:nth-child(3) > label > .course-icon > i {
+footer > div:nth-child(3) > label > .course > i {
   font-size: 22px;
 }
 footer > div:nth-child(4) > label > .contact {
@@ -155,7 +155,7 @@ footer > div:nth-child(4) > label > .contact {
   border-radius: 50%;
   background-color: #087df3;
 }
-footer > div:nth-child(4) > label > .contact-icon > i {
+footer > div:nth-child(4) > label > .contact > i {
   font-size: 22px;
 }
 footer > div:nth-child(3) > label > p,
