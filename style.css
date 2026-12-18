@@ -152,9 +152,6 @@ footer > div:nth-child(3) > label > p,
 footer > div:nth-child(4) > label > p {
   margin: 0;
 }
-p {
-  margin-top: 25px;
-}
 .ustozlar {
     margin-top: 30px;
 }
@@ -163,6 +160,7 @@ p {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 15px;
+    font-size: 20px;
 }
 .ustoz-sarlavha h2 {
     color: #09266e;
@@ -214,6 +212,7 @@ p {
     border-radius: 15px;
     font-size: 12px;
 }
+
 @media (max-width: 992px) {
     .ustoz-box {
         flex-wrap: wrap;
@@ -229,39 +228,24 @@ p {
     .ustoz-sarlavha h2 {
         font-size: 22px;
     }
-}
+  }
 @media (max-width: 600px) {
-    .ustoz-sarlavha {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
-    }
-    .ustoz-sarlavha h2 {
-        font-size: 21px;
-    }
-    .ustoz-sarlavha p {
-        font-size: 13px;
-        margin: 5px 0;
-    }
-    .ustoz-sarlavha button {
-        padding: 10px 20px;
-    }
+
     .ustoz-box {
+        display: flex;
         flex-direction: column;
-        gap: 12px;
+        flex-wrap: nowrap;
+        width: 100%;
+        gap: 15px;
     }
+
     .ustoz {
         width: 100%;
         box-sizing: border-box;
+        flex: none;
     }
-    .ustoz img {
-        width: 85px;
-        height: 100px;
-    }
-    .ustoz h3 {
-        font-size: 14px;
-    }
-    .ustoz p {
-        font-size: 12px;
-    }
+
+}
+.bir i{
+  padding: 10px;
 }
