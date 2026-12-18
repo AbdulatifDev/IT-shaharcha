@@ -155,3 +155,113 @@ footer > div:nth-child(4) > label > p {
 p {
   margin-top: 25px;
 }
+.ustozlar {
+    margin-top: 30px;
+}
+.ustoz-sarlavha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.ustoz-sarlavha h2 {
+    color: #09266e;
+    font-size: 25px;
+    margin: 0;
+}
+.ustoz-sarlavha p {
+    color: #31538e;
+}
+.ustoz-sarlavha button {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+}
+.ustoz-box {
+    display: flex;
+    gap: 15px;
+}
+.ustoz {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #d5e6ff;
+    border-radius: 15px;
+    background: white;
+}
+.ustoz img {
+    width: 90px;
+    height: 110px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.ustoz h3 {
+    color: #09266e;
+    font-size: 14px;
+}
+.ustoz p {
+    color: #31538e;
+    font-size: 13px;
+}
+.ustoz span {
+    background: #eaf3ff;
+    color: #16418b;
+    padding: 5px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+@media (max-width: 992px) {
+    .ustoz-box {
+        flex-wrap: wrap;
+    }
+    .ustoz {
+        width: 46%;
+        box-sizing: border-box;
+    }
+    .ustoz img {
+        width: 80px;
+        height: 100px;
+    }
+    .ustoz-sarlavha h2 {
+        font-size: 22px;
+    }
+}
+@media (max-width: 600px) {
+    .ustoz-sarlavha {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .ustoz-sarlavha h2 {
+        font-size: 21px;
+    }
+    .ustoz-sarlavha p {
+        font-size: 13px;
+        margin: 5px 0;
+    }
+    .ustoz-sarlavha button {
+        padding: 10px 20px;
+    }
+    .ustoz-box {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .ustoz {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .ustoz img {
+        width: 85px;
+        height: 100px;
+    }
+    .ustoz h3 {
+        font-size: 14px;
+    }
+    .ustoz p {
+        font-size: 12px;
+    }
+}
