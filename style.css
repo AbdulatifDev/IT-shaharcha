@@ -162,6 +162,7 @@ nav{
     display: flex;
     flex-direction: column;
     background-color: rgb(0, 0, 114);
+    position: absolute;
 }
 nav:nth-child(7){
     width: 100px;
@@ -172,8 +173,6 @@ nav:nth-child(7){
 .imgb{
     width: 100%;
     padding:  20px;
-
-
 }
 .navdiv{
     display: flex;
@@ -211,8 +210,8 @@ nav h2{
     bottom: 0;
     left: 15px;
     width: 80%;
-    margin-top: 10vh;
-    margin-left: 10%;
+    /* margin-top: 10vh;
+    margin-left: 10%; */
     font-size: 20px;
 }
 .buttonb{
@@ -222,8 +221,8 @@ nav h2{
     bottom: 0;
     left: 15px;
     width: 80%;
-    margin-top: 1vh;
-    margin-left: 10%;
+    /* margin-top: 1vh;
+    margin-left: 10%; */
     font-size: 20px;
 
 }
@@ -248,7 +247,10 @@ nav button:hover{
 }
 .imga{
   width: 100%;
-  margin-top: 20px;
+
+  bottom: -10vh;
+  position: relative;
+
 }
 nav button{
   font-size: 20px;
@@ -260,4 +262,9 @@ nav button{
   nav{
     display: none;
   }
+}
+.navbutton{
+  left: 10%;
+  bottom: -20vh;
+  position: relative;
 }
