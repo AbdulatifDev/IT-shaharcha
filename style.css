@@ -10,21 +10,13 @@ footer {
   gap: 24px;
   padding: 40px 24px;
   background-image:
-    radial-gradient(
-      ellipse at 5% 0%,
-      rgba(0, 174, 255, 0.65),
-      transparent 35%
-    ),
+    radial-gradient(ellipse at 5% 0%, rgba(0, 174, 255, 0.65), transparent 35%),
     radial-gradient(
       ellipse at 95% 100%,
       rgba(0, 119, 255, 0.5),
       transparent 40%
     ),
-    radial-gradient(
-      circle at 50% 50%,
-      rgba(0, 65, 180, 0.35),
-      transparent 70%
-    ),
+    radial-gradient(circle at 50% 50%, rgba(0, 65, 180, 0.35), transparent 70%),
     linear-gradient(
       125deg,
       #020b2e 0%,
@@ -81,48 +73,26 @@ footer > div:nth-child(1) > div > a:nth-child(3) {
 footer > div:nth-child(1) > div > a:nth-child(4) {
   background-color: #078af7;
 }
-footer > div:nth-child(2) > p:nth-child(1) {
-  font-size: 21px;
-  font-weight: 600;
-  color: #fff;
-}
-footer > div:nth-child(2) > a {
-  font-size: 14px;
-  font-weight: 400;
-  text-decoration: none;
-  margin-top: 20px;
-  display: block;
-  color: white;
-}
-footer > div:nth-child(2) > a::before {
-  content: "› ";
-  color: #15c8ff;
-  font-size: 24px;
-}
-footer > div:nth-child(2) > a:hover {
-  color: blue;
-  font-size: 15px;
-}
-footer > div:nth-child(3) > p,
-footer > div:nth-child(4) > p {
+footer > div:nth-child(2) > p,
+footer > div:nth-child(3) > p {
   font-size: 21px;
   font-weight: 600;
   color: white;
 }
-footer > div:nth-child(3) > label,
-footer > div:nth-child(4) > label {
+footer > div:nth-child(2) > label,
+footer > div:nth-child(3) > label {
   display: flex;
   align-items: center;
   gap: 12px;
   margin-top: 12px;
 }
-footer > div:nth-child(3) > label > *,
-footer > div:nth-child(4) > label > * {
+footer > div:nth-child(2) > label > *,
+footer > div:nth-child(3) > label > * {
   font-size: 14px;
   font-weight: 400;
   color: white;
 }
-footer > div:nth-child(3) > label > .course {
+footer > div:nth-child(2) > label > .course {
   display: inline-flex;
   width: 46px;
   height: 46px;
@@ -132,10 +102,10 @@ footer > div:nth-child(3) > label > .course {
   border-radius: 14px;
   background-color: #087df3;
 }
-footer > div:nth-child(3) > label > .course > i {
+footer > div:nth-child(2) > label > .course > i {
   font-size: 22px;
 }
-footer > div:nth-child(4) > label > .contact {
+footer > div:nth-child(3) > label > .contact {
   display: inline-flex;
   width: 46px;
   height: 46px;
@@ -145,11 +115,11 @@ footer > div:nth-child(4) > label > .contact {
   border-radius: 50%;
   background-color: #087df3;
 }
-footer > div:nth-child(4) > label > .contact > i {
+footer > div:nth-child(3) > label > .contact > i {
   font-size: 22px;
 }
-footer > div:nth-child(3) > label > p,
-footer > div:nth-child(4) > label > p {
+footer > div:nth-child(2) > label > p,
+footer > div:nth-child(3) > label > p {
   margin: 0;
 }
 p {
@@ -158,4 +128,9 @@ p {
 container {
   display: block;
   margin-left: 300px;
+}
+@media screen and (max-width: 480px) {
+  container {
+    margin-left: 0px;
+  }
 }
