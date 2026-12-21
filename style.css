@@ -3,6 +3,9 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+
+/* Footer styles */
 footer {
   display: flex;
   justify-content: space-around;
@@ -122,10 +125,8 @@ footer > div:nth-child(2) > label > p,
 footer > div:nth-child(3) > label > p {
   margin: 0;
 }
-p {
-  margin-top: 25px;
-}
-container {
+
+container{
   display: block;
   margin-left: 300px;
 }
@@ -235,7 +236,7 @@ nav button{
 .buttona i, .buttonb i{
   margin-right: 5px;
 }
-@media screen and (max-width: 670px) {
+@media screen and (max-width: 480px) {
   nav{
     display: none;
   }
